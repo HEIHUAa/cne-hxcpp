@@ -23,6 +23,7 @@
 #endif
 
 #include <string>
+#include <vector>
 #include <stdlib.h>
 
 
